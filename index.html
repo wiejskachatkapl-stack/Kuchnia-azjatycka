@@ -96,7 +96,14 @@
 @media screen and (max-width:1050px){.recipe-readable{grid-template-columns:minmax(0,0.85fr) minmax(0,1.15fr);gap:9px}.readable-content{font-size:17px;padding:11px 12px}.readable-column h3{font-size:23px;padding:12px}.method-list li{padding-left:34px}.method-list li::before{width:25px;height:25px}}
 @media screen and (max-width:760px){.recipe-readable{display:flex;flex-direction:column;overflow:auto;gap:8px}.readable-column{flex:none;min-height:auto;overflow:visible}.readable-content{font-size:18px;overflow:visible;flex:none}.recipe-dish-photo{display:block;max-width:220px;align-self:center}.readable-column h3{padding:10px 13px}.recipe-scan img{cursor:zoom-in}#detailOverlay .modal-actions{max-width:59%}#detailOverlay .modal-actions .btn{padding:6px}.method-list li{padding-bottom:10px}}
 @media print{.recipe-readable{display:block;overflow:visible}.readable-column{display:block;overflow:visible;page-break-inside:auto;border:none}.readable-content{overflow:visible;font-size:12pt}.recipe-scan{display:block;overflow:visible;border:none}.recipe-scan img{display:block!important;max-width:100%;height:auto}.recipe-dish-photo{display:none!important}}
-.source-online-link{color:#285640;font-weight:650;text-decoration:underline;text-underline-offset:2px;overflow-wrap:anywhere}.source-online-link:hover{color:#c66c37}.recipe-dish-photo[hidden]{display:none!important}.dish-zoom-button{display:block;width:100%;height:100%;padding:0;border:0;background:transparent;cursor:zoom-in}.zoom img{max-height:calc(100dvh - 90px);width:auto;max-width:100%;object-fit:contain}.zoom{align-items:center}</style>
+.source-online-link{color:#285640;font-weight:650;text-decoration:underline;text-underline-offset:2px;overflow-wrap:anywhere}.source-online-link:hover{color:#c66c37}.recipe-dish-photo[hidden]{display:none!important}.dish-zoom-button{display:block;width:100%;height:100%;padding:0;border:0;background:transparent;cursor:zoom-in}.zoom img{max-height:calc(100dvh - 90px);width:auto;max-width:100%;object-fit:contain}.zoom{align-items:center}
+@media screen and (max-width:760px){
+#detailOverlay .detail{grid-template-rows:auto auto minmax(0,1fr);grid-template-areas:"search" "photo" "main";}
+#detailOverlay #detailPhoto:not([hidden]){grid-area:photo;display:block;width: min(100%,220px);height:clamp(70px,16dvh,125px);aspect-ratio:auto;justify-self:center;align-self:center;}
+#detailOverlay #detailPhoto img{object-fit:contain;}
+#detailOverlay .detail:has(#detailPhoto[hidden]){grid-template-rows:auto minmax(0,1fr);grid-template-areas:"search" "main";}
+}
+</style>
 <link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#183e35"><link rel="apple-touch-icon" href="icon-192.png"></head>
 <body>
 <div class="layout">
@@ -104,7 +111,7 @@
 <button class="brand" data-view="recipes"><span class="brand-icon">♨</span><span><small>GOTUJ Z KUCHNJA</small><strong>Kuchnia<br>azjatycka</strong></span></button>
 <nav class="nav" aria-label="Nawigacja główna"><div class="side-label">KSIĘGA SMAKÓW</div><button data-view="recipes" class="active"><span class="icon">▦</span> Przepisy</button><button data-view="cuisines"><span class="icon">◎</span> Kuchnie świata</button><button data-view="guide"><span class="icon">✦</span> Spiżarnia</button><button data-view="mine"><span class="icon">♡</span> Moja książka <span id="favSide"></span></button></nav>
 <div><div class="side-label">RODZAJE POTRAW</div><div id="sidecats"></div></div>
-<div class="side-foot">Kuchnia azjatycka v1012<br>Przepisy dostępne offline<br><button class="btn btn-plain" style="color:#e3c18d;padding-left:0" id="backupSide">Kopia danych / import</button></div>
+<div class="side-foot">Kuchnia azjatycka v1013<br>Przepisy dostępne offline<br><button class="btn btn-plain" style="color:#e3c18d;padding-left:0" id="backupSide">Kopia danych / import</button></div>
 </aside>
 <main class="main">
 <div class="topbar"><div class="eyebrow">Gotuj z kuchnJA <span aria-hidden="true">/</span> Twoja książka kucharska</div><div class="top-actions"><button class="btn hide-mobile" id="backupTop">Kopia danych</button><button class="btn btn-primary" id="addBtn">＋ Dodaj <span class="hide-mobile">przepis</span></button></div></div>
