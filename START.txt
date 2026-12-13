@@ -1,0 +1,12 @@
+KUCHNIA AZJATYCKA – GOTUJ Z KUCHNJA
+Wersja 1011
+
+1. Rozpakuj cały ZIP do folderu.
+2. Uruchom index.html w przeglądarce. Nie przenoś samego index.html bez assets.
+3. Przed aktualizacją wyeksportuj kopię swoich notatek, przepisów i ulubionych, a następnie zaimportuj ją w nowej wersji.
+
+460 przepisów: 287 wcześniejszych oraz 173 opracowanych na podstawie publicznych stron House of Asia, z odnośnikami do źródeł. W tej wersji dodano 55 kolejnych przepisów. Nowe pozycje znajdziesz po filtrze Przepisy z internetu. Ich składniki i ilości są uporządkowane, instrukcje opisane własnymi słowami.
+Pełnostronicowe grafiki PDF zostały usunięte w wersji 1006. Pozostawiono zdjęcia dań i 19 powiększonych fragmentów 15 skanowanych przepisów, ponieważ zawierają treść niezbędną do ich przygotowania. Nowe przepisy nie zawierają pobranych fotografii z internetu.
+Aplikacja działa offline. Wyszukiwarka Allegro i odnośniki do stron źródłowych wymagają internetu.
+
+PWA: umieść całą zawartość na serwerze HTTPS (np. GitHub Pages). Otwórz stronę online, poczekaj na zapis zasobów, następnie zainstaluj z menu przeglądarki; na iPhone Safari > Udostępnij > Do ekranu początkowego. Lokalny HTML działa jak wcześniej, ale nie instaluje PWA. Baza bez zmian: 460 pozycji.
